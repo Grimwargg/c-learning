@@ -1,0 +1,16 @@
+{
+   "version": "0.2.0",
+   "configurations": [
+        {
+            "name":"Launch INI File Parser Tester",
+            "type":"cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/bin/INI File Parser Tester.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd":"${workspaceFolder}/bin",
+            "environment": [],
+            "externalConsole": true
+        }
+   ] 
+}

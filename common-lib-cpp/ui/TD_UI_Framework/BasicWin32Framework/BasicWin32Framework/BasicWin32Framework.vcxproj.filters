@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="App">
+      <UniqueIdentifier>{d3420053-1484-4f24-85d9-cfc87bc96b0f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core">
+      <UniqueIdentifier>{db951c8d-774d-4227-8cd2-3a9ff486816a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Window">
+      <UniqueIdentifier>{36cac2f2-a88b-4bb6-b323-7d618571f192}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Test">
+      <UniqueIdentifier>{4984dd26-4e64-41cc-bb86-6e6671267eb2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Test\STACC">
+      <UniqueIdentifier>{0ee7392e-1a04-480b-8e07-4c41a46522b9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Window\Frontmost Window">
+      <UniqueIdentifier>{dfc87ca0-fa8f-4d6e-bc2e-ea044982cba9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Window\Frontmost Window\Frame">
+      <UniqueIdentifier>{7c6638fe-30f7-4361-b5c6-ee58366a0226}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Window\Frontmost Window\Dialog">
+      <UniqueIdentifier>{5ccabf22-bfdc-456b-9a8e-3c3dd3b1c399}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Utils">
+      <UniqueIdentifier>{8648ad5b-8832-4354-bdc3-aac35301abf8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Utils\WindowClassMgr">
+      <UniqueIdentifier>{19715b41-b972-4c17-be73-dfe593ef6859}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="tdWindow.cpp">
+      <Filter>Core\Window</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="tdApp.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="STACC.cpp">
+      <Filter>Test\STACC</Filter>
+    </ClCompile>
+    <ClCompile Include="tdFrontmostWindow.cpp">
+      <Filter>Core\Window\Frontmost Window</Filter>
+    </ClCompile>
+    <ClCompile Include="tdFrame.cpp">
+      <Filter>Core\Window\Frontmost Window\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowClassMgr.cpp">
+      <Filter>Core\Utils\WindowClassMgr</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="tdWindow.h">
+      <Filter>Core\Window</Filter>
+    </ClInclude>
+    <ClInclude Include="tdApp.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="STACC.h">
+      <Filter>Test\STACC</Filter>
+    </ClInclude>
+    <ClInclude Include="tdFrontmostWindow.h">
+      <Filter>Core\Window\Frontmost Window</Filter>
+    </ClInclude>
+    <ClInclude Include="tdFrame.h">
+      <Filter>Core\Window\Frontmost Window\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="defines.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="WindowClassMgr.h">
+      <Filter>Core\Utils\WindowClassMgr</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

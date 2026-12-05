@@ -1,0 +1,48 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build INI File Parser",
+            "type": "shell",
+            "command": "${workspaceFolder}/Parser/build.bat",
+            "options":{
+                "cwd": "${workspaceFolder}/Parser"
+            },
+            "problemMatcher":[
+                "$gcc"
+            ],
+            "group": "build"
+        },
+
+        {
+            "label": "Build INI File Parser Tester",
+            "type": "shell",
+            "command": "${workspaceFolder}/INI File Parser Tester/build.bat",
+            "options": {
+                "cwd": "${workspaceFolder}/INI File Parser Tester"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": "build"
+        },
+
+        {
+            "label": "Build Everything",
+            "type": "shell",
+            "command": "${workspaceFolder}/build-all.bat",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
